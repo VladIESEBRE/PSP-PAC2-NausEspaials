@@ -1,0 +1,17 @@
+JDK 21.0.13.1 · 16 CPU · 1000 misiones · semilla 4902026 · 8 equipos · límite de cohetes 2
+
+== Duraciones cortas (escala 0.002)
+| Versión | Arranque plataformas | Mediana | Misiones/s | Aceleración |
+|---|---|---|---|---|
+| Secuencial | - | 8,64 s | 116 | 1,00× |
+| Mixta · 1 plataforma | 51 ms | 5,22 s | 192 | 1,66× |
+| Mixta · 2 plataformas | 39 ms | 2,65 s | 378 | 3,26× |
+| Mixta · 4 plataformas | 56 ms | 2,36 s | 425 | 3,67× |
+
+== Sin retardo (1 ms por fase)
+| Versión | Arranque plataformas | Mediana | Misiones/s | Aceleración |
+|---|---|---|---|---|
+| Secuencial | - | 2,21 s | 453 | 1,00× |
+| Mixta · 1 plataforma | 46 ms | 1,72 s | 581 | 1,28× |
+| Mixta · 2 plataformas | 44 ms | 0,89 s | 1129 | 2,49× |
+| Mixta · 4 plataformas | 48 ms | 0,82 s | 1221 | 2,69× |

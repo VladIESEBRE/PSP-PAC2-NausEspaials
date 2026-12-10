@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.BorderPane?>
+<!-- TODO DI: construir el centre de control amb Scene Builder.
+     Aquest contenidor buit permet carregar la finestra abans de completar la tasca.
+     Consulteu docs/DI.md. -->
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cat.iesebre.missio.ControlController"/>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="cat.iesebre.missio.NausController">
+ <center><Pane fx:id="espai"><children><Canvas fx:id="canvas" width="640" height="430"/></children></Pane></center>
+ <bottom><VBox spacing="8"><padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+ <Label fx:id="recursos" wrapText="true"/><FlowPane hgap="8" vgap="8"><Button fx:id="inicia" text="Inicia / continua" onAction="#inicia"/><ComboBox fx:id="seleccio" prefWidth="115" accessibleText="Selecciona una missió"/><Button fx:id="cancella" text="Cancel·la" onAction="#cancella"/><Button fx:id="atura" text="Atura lot" onAction="#atura"/></FlowPane><Label fx:id="info" wrapText="true"/>
+ </VBox></bottom>
+</BorderPane>

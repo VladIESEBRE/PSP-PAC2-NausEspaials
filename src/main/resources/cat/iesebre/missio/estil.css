@@ -1,0 +1,3 @@
+/* Estil mínim proporcionat. TODO DI: definir els estils del centre de control. */
+.root { -fx-font-family: "SansSerif"; -fx-font-size: 13px; -fx-base: #e7edf2; -fx-background-color: #f5f7fa; }
+.button { -fx-padding: 8 13; }
